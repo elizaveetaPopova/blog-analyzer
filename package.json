@@ -1,0 +1,23 @@
+{
+  "name": "blog-analyzer",
+  "version": "1.0.0",
+  "description": "Анализатор рекомендаций статей блога",
+  "main": "analyzer.js",
+  "type": "module",
+  "scripts": {
+    "start": "node analyzer.js",
+    "analyze": "node analyzer.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "puppeteer": "^24.26.1"
+  },
+  "keywords": [
+    "blog",
+    "analyzer",
+    "recommendations"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

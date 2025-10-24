@@ -1,0 +1,262 @@
+[
+  {
+    "url": "https://practicum.yandex.ru/b2b/blog/hanting-sotrudnikov/",
+    "recommendations": [
+      {
+        "title": "Кто такие HiPo‑сотрудники",
+        "desc": "Мнение",
+        "link": "https://practicum.yandex.ru/b2b/blog/hipo/"
+      },
+      {
+        "title": "Оценка персонала с помощью ассессмент‑центра",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/assesment-centr/"
+      },
+      {
+        "title": "Ротация кадров: зачем нужна и как организовать",
+        "desc": "Мнение",
+        "link": "https://practicum.yandex.ru/b2b/blog/rotaciya-kadrov-ponyatie-i-celi/"
+      }
+    ]
+  },
+  {
+    "url": "https://practicum.yandex.ru/b2b/blog/ai-v-biznese/",
+    "recommendations": [
+      {
+        "title": "Как организовать обучение сотрудников",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/kak-organizovat-obuchenie-personala/"
+      },
+      {
+        "title": "Как эффективно управлять удалённой командой",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/upravlenie-udalennymi-komandami/"
+      },
+      {
+        "title": "Развитие сотрудников: что это такое и для чего нужно компании",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/professionalnoe-razvitie-sotrudnikov/"
+      }
+    ]
+  },
+  {
+    "url": "https://practicum.yandex.ru/b2b/blog/iskusstvennyj-intellekt-v-obrazovanii/",
+    "recommendations": [
+      {
+        "title": "Как организовать обучение сотрудников",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/kak-organizovat-obuchenie-personala/"
+      },
+      {
+        "title": "Как построить систему мотивации персонала",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/motivaciya-personala/"
+      },
+      {
+        "title": "Развитие сотрудников: что это такое и для чего нужно компании",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/professionalnoe-razvitie-sotrudnikov/"
+      }
+    ]
+  },
+  {
+    "url": "https://practicum.yandex.ru/b2b/blog/individualnyj-plan-razvitiya-sotrudnika/",
+    "recommendations": [
+      {
+        "title": "Кто такие HiPo‑сотрудники",
+        "desc": "Мнение",
+        "link": "https://practicum.yandex.ru/b2b/blog/hipo/"
+      },
+      {
+        "title": "Что такое профиль должности",
+        "desc": "Мнение",
+        "link": "https://practicum.yandex.ru/b2b/blog/profil-dolzhnosti/"
+      },
+      {
+        "title": "Модель Киркпатрика и другие методы оценки эффективности обучения",
+        "desc": "Мнение",
+        "link": "https://practicum.yandex.ru/b2b/blog/professionalnoe-razvitie-sotrudnikov/"
+      }
+    ]
+  },
+  {
+    "url": "https://practicum.yandex.ru/b2b/blog/assesment-centr/",
+    "recommendations": [
+      {
+        "title": "Кто такие HiPo‑сотрудники",
+        "desc": "Мнение",
+        "link": "https://practicum.yandex.ru/b2b/blog/hipo/"
+      },
+      {
+        "title": "Что такое профиль должности",
+        "desc": "Мнение",
+        "link": "https://practicum.yandex.ru/b2b/blog/profil-dolzhnosti/"
+      },
+      {
+        "title": "Развитие сотрудников: что это такое и для чего нужно компании",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/professionalnoe-razvitie-sotrudnikov/"
+      }
+    ]
+  },
+  {
+    "url": "https://practicum.yandex.ru/b2b/blog/hipo/",
+    "recommendations": [
+      {
+        "title": "Как организовать обучение сотрудников",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/kak-organizovat-obuchenie-personala/"
+      },
+      {
+        "title": "Оценка персонала с помощью ассессмент-центра",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/assesment-centr/"
+      },
+      {
+        "title": "Развитие сотрудников: что это такое и для чего нужно компании",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/professionalnoe-razvitie-sotrudnikov/"
+      }
+    ]
+  },
+  {
+    "url": "https://practicum.yandex.ru/b2b/blog/rotaciya-kadrov-ponyatie-i-celi/",
+    "recommendations": [
+      {
+        "title": "Как организовать обучение сотрудников",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/kak-organizovat-obuchenie-personala/"
+      },
+      {
+        "title": "Что такое профиль должности",
+        "desc": "Мнение",
+        "link": "https://practicum.yandex.ru/b2b/blog/profil-dolzhnosti/"
+      },
+      {
+        "title": "Развитие сотрудников: что это такое и для чего нужно компании",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/professionalnoe-razvitie-sotrudnikov/"
+      }
+    ]
+  },
+  {
+    "url": "https://practicum.yandex.ru/b2b/blog/profil-dolzhnosti/",
+    "recommendations": [
+      {
+        "title": "Как организовать обучение сотрудников",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/kak-organizovat-obuchenie-personala/"
+      },
+      {
+        "title": "Как построить систему мотивации персонала",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/motivaciya-personala/"
+      },
+      {
+        "title": "Развитие сотрудников: что это такое и для чего нужно компании",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/professionalnoe-razvitie-sotrudnikov/"
+      }
+    ]
+  },
+  {
+    "url": "https://practicum.yandex.ru/b2b/blog/upravlenie-udalennymi-komandami/",
+    "recommendations": [
+      {
+        "title": "Как организовать обучение сотрудников",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/kak-organizovat-obuchenie-personala/"
+      },
+      {
+        "title": "Как построить систему мотивации персонала",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/motivaciya-personala/"
+      },
+      {
+        "title": "Развитие сотрудников: что это такое и для чего нужно компании",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/professionalnoe-razvitie-sotrudnikov/"
+      }
+    ]
+  },
+  {
+    "url": "https://practicum.yandex.ru/b2b/blog/kak-organizovat-obuchenie-personala/",
+    "recommendations": [
+      {
+        "title": "Как построить систему мотивации персонала",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/motivaciya-personala/"
+      },
+      {
+        "title": "Развитие сотрудников: что это такое и для чего нужно компании",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/professionalnoe-razvitie-sotrudnikov/"
+      },
+      {
+        "title": "Как эффективно управлять удалённой командой",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/upravlenie-udalennymi-komandami/"
+      }
+    ]
+  },
+  {
+    "url": "https://practicum.yandex.ru/b2b/blog/motivaciya-personala/",
+    "recommendations": [
+      {
+        "title": "Как организовать обучение сотрудников",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/kak-organizovat-obuchenie-personala/"
+      },
+      {
+        "title": "Модель Киркпатрика и другие методы оценки эффективности обучения",
+        "desc": "Мнение",
+        "link": "https://practicum.yandex.ru/b2b/blog/model-kirkpatrika-i-drugie-metody-otsenki-effektivnosti-obucheniya/"
+      },
+      {
+        "title": "Развитие сотрудников: что это такое и для чего нужно компании",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/professionalnoe-razvitie-sotrudnikov/"
+      }
+    ]
+  },
+  {
+    "url": "https://practicum.yandex.ru/b2b/blog/model-kirkpatrika-i-drugie-metody-otsenki-effektivnosti-obucheniya/",
+    "recommendations": [
+      {
+        "title": "Как организовать обучение сотрудников",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/kak-organizovat-obuchenie-personala/"
+      },
+      {
+        "title": "Развитие сотрудников: что это такое и для чего нужно компании",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/professionalnoe-razvitie-sotrudnikov/"
+      },
+      {
+        "title": "Как эффективно управлять удалённой командой",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/upravlenie-udalennymi-komandami/"
+      }
+    ]
+  },
+  {
+    "url": "https://practicum.yandex.ru/b2b/blog/professionalnoe-razvitie-sotrudnikov/",
+    "recommendations": [
+      {
+        "title": "Как организовать обучение сотрудников",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/kak-organizovat-obuchenie-personala/"
+      },
+      {
+        "title": "Модель Киркпатрика и другие методы оценки эффективности обучения",
+        "desc": "Мнение",
+        "link": "https://practicum.yandex.ru/b2b/blog/model-kirkpatrika-i-drugie-metody-otsenki-effektivnosti-obucheniya/"
+      },
+      {
+        "title": "Как эффективно управлять удалённой командой",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/upravlenie-udalennymi-komandami/"
+      }
+    ]
+  }
+]
