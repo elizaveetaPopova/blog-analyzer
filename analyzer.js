@@ -3,6 +3,15 @@ import fs from "fs";
 import path from "path";
 
 const articleLinks = [
+  "https://practicum.yandex.ru/b2b/blog/kak-zashchitit-kommercheskuyu-tajnu/",
+  "https://practicum.yandex.ru/b2b/blog/kak-ocenit-ehffektivnost-obucheniya-sotrudnikov/",
+  "https://practicum.yandex.ru/b2b/blog/kak-vnedrit-kpi-v-kompanii/",
+  "https://practicum.yandex.ru/b2b/blog/trendy-korporativnogo-obuchyeniya-v-2026-godu/",
+  "https://practicum.yandex.ru/b2b/blog/obuchenie-personala-na-rabochem-meste/",
+  "https://practicum.yandex.ru/b2b/blog/sozdanie-korporativnoj-bazy-znanij/",
+  "https://practicum.yandex.ru/b2b/blog/chto-dolzhen-umet-rukovoditel/",
+  "https://practicum.yandex.ru/b2b/blog/model-kompetencij/",
+  "https://practicum.yandex.ru/b2b/blog/ocenka-personala-kakie-est-metody-i-instrumenty/",
   "https://practicum.yandex.ru/b2b/blog/hanting-sotrudnikov/",
   "https://practicum.yandex.ru/b2b/blog/ai-v-biznese/",
   "https://practicum.yandex.ru/b2b/blog/iskusstvennyj-intellekt-v-obrazovanii/",
@@ -34,7 +43,7 @@ async function scrapeRecommendations(page, url) {
       return { url, recommendations: [] };
     }
 
-    await new Promise((r) => setTimeout(r, 2000)); 
+    await new Promise((r) => setTimeout(r, 2000));
 
     const recommendations = await page.evaluate(() => {
       const blocks = document.querySelectorAll(

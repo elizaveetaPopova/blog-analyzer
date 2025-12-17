@@ -1,5 +1,185 @@
 [
   {
+    "url": "https://practicum.yandex.ru/b2b/blog/kak-zashchitit-kommercheskuyu-tajnu/",
+    "recommendations": [
+      {
+        "title": "Что должен уметь руководитель",
+        "desc": "Тренд",
+        "link": "https://practicum.yandex.ru/b2b/blog/chto-dolzhen-umet-rukovoditel/"
+      },
+      {
+        "title": "Модель компетенций: что это, типы и этапы разработки",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/model-kompetencij/"
+      },
+      {
+        "title": "Искусственный интеллект в корпоративном обучении",
+        "desc": "Тренд",
+        "link": "https://practicum.yandex.ru/b2b/blog/iskusstvennyj-intellekt-v-obrazovanii/"
+      }
+    ]
+  },
+  {
+    "url": "https://practicum.yandex.ru/b2b/blog/kak-ocenit-ehffektivnost-obucheniya-sotrudnikov/",
+    "recommendations": [
+      {
+        "title": "Система оценки персонала: что это, современные методы и критерии",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/ocenka-personala-kakie-est-metody-i-instrumenty/"
+      },
+      {
+        "title": "Создание корпоративной базы знаний: как учесть всё",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/sozdanie-korporativnoj-bazy-znanij/"
+      },
+      {
+        "title": "Обучение персонала на рабочем месте",
+        "desc": "Тренд",
+        "link": "https://practicum.yandex.ru/b2b/blog/obuchenie-personala-na-rabochem-meste/"
+      }
+    ]
+  },
+  {
+    "url": "https://practicum.yandex.ru/b2b/blog/kak-vnedrit-kpi-v-kompanii/",
+    "recommendations": [
+      {
+        "title": "Система оценки персонала: что это, современные методы и критерии",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/ocenka-personala-kakie-est-metody-i-instrumenty/"
+      },
+      {
+        "title": "Оценка персонала с помощью ассессмент‑центра",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/assesment-centr/"
+      },
+      {
+        "title": "Кто такие HiPo‑сотрудники",
+        "desc": "Мнение",
+        "link": "https://practicum.yandex.ru/b2b/blog/hipo/"
+      }
+    ]
+  },
+  {
+    "url": "https://practicum.yandex.ru/b2b/blog/trendy-korporativnogo-obuchyeniya-v-2026-godu/",
+    "recommendations": [
+      {
+        "title": "Искусственный интеллект в бизнесе",
+        "desc": "Тренд",
+        "link": "https://practicum.yandex.ru/b2b/blog/ai-v-biznese/"
+      },
+      {
+        "title": "Что должен уметь руководитель",
+        "desc": "Тренд",
+        "link": "https://practicum.yandex.ru/b2b/blog/chto-dolzhen-umet-rukovoditel/"
+      },
+      {
+        "title": "Модель компетенций: что это, типы и этапы разработки",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/model-kompetencij/"
+      }
+    ]
+  },
+  {
+    "url": "https://practicum.yandex.ru/b2b/blog/obuchenie-personala-na-rabochem-meste/",
+    "recommendations": [
+      {
+        "title": "Создание корпоративной базы знаний: как учесть всё",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/sozdanie-korporativnoj-bazy-znanij/"
+      },
+      {
+        "title": "Ротация кадров: зачем нужна и как организовать",
+        "desc": "Мнение",
+        "link": "https://practicum.yandex.ru/b2b/blog/rotaciya-kadrov-ponyatie-i-celi/"
+      },
+      {
+        "title": "Что такое хедхантинг?",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/hanting-sotrudnikov/"
+      }
+    ]
+  },
+  {
+    "url": "https://practicum.yandex.ru/b2b/blog/sozdanie-korporativnoj-bazy-znanij/",
+    "recommendations": [
+      {
+        "title": "Искусственный интеллект в бизнесе",
+        "desc": "Тренд",
+        "link": "https://practicum.yandex.ru/b2b/blog/ai-v-biznese/"
+      },
+      {
+        "title": "Искусственный интеллект в корпоративном обучении",
+        "desc": "Тренды",
+        "link": "https://practicum.yandex.ru/b2b/blog/iskusstvennyj-intellekt-v-obrazovanii/"
+      },
+      {
+        "title": "Как составить индивидуальный план развития сотрудника",
+        "desc": "Мнение",
+        "link": "https://practicum.yandex.ru/b2b/blog/individualnyj-plan-razvitiya-sotrudnika/"
+      }
+    ]
+  },
+  {
+    "url": "https://practicum.yandex.ru/b2b/blog/chto-dolzhen-umet-rukovoditel/",
+    "recommendations": [
+      {
+        "title": "Как составить индивидуальный план развития сотрудника",
+        "desc": "Мнение",
+        "link": "https://practicum.yandex.ru/b2b/blog/individualnyj-plan-razvitiya-sotrudnika/"
+      },
+      {
+        "title": "Система оценки персонала: что это, современные методы и критерии",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/ocenka-personala-kakie-est-metody-i-instrumenty/"
+      },
+      {
+        "title": "Модель компетенций: что это, типы и этапы разработки",
+        "desc": "Гайд",
+        "link": "https://practicum.yandex.ru/b2b/blog/model-kompetencij/"
+      }
+    ]
+  },
+  {
+    "url": "https://practicum.yandex.ru/b2b/blog/model-kompetencij/",
+    "recommendations": [
+      {
+        "title": "Как составить индивидуальный план развития сотрудника",
+        "desc": "Мнение",
+        "link": "https://practicum.yandex.ru/b2b/blog/individualnyj-plan-razvitiya-sotrudnika/"
+      },
+      {
+        "title": "Ротация кадров: зачем нужна и как организовать",
+        "desc": "Мнение",
+        "link": "https://practicum.yandex.ru/b2b/blog/rotaciya-kadrov-ponyatie-i-celi/"
+      },
+      {
+        "title": "Модель Киркпатрика и другие методы оценки эффективности обучения",
+        "desc": "Мнение",
+        "link": "https://practicum.yandex.ru/b2b/blog/kak-organizovat-obuchenie-personala/"
+      }
+    ]
+  },
+  {
+    "url": "https://practicum.yandex.ru/b2b/blog/ocenka-personala-kakie-est-metody-i-instrumenty/",
+    "recommendations": [
+      {
+        "title": "Искусственный интеллект в бизнесе",
+        "desc": "Тренд",
+        "link": "https://practicum.yandex.ru/b2b/blog/ai-v-biznese/"
+      },
+      {
+        "title": "Модель Киркпатрика и другие методы оценки эффективности обучения",
+        "desc": "Мнение",
+        "link": "https://practicum.yandex.ru/b2b/blog/model-kirkpatrika-i-drugie-metody-otsenki-effektivnosti-obucheniya/"
+      },
+      {
+        "title": "Искусственный интеллект в корпоративном обучении",
+        "desc": "Тренды",
+        "link": "https://practicum.yandex.ru/b2b/blog/iskusstvennyj-intellekt-v-obrazovanii/"
+      }
+    ]
+  },
+  {
     "url": "https://practicum.yandex.ru/b2b/blog/hanting-sotrudnikov/",
     "recommendations": [
       {
@@ -75,7 +255,7 @@
       {
         "title": "Модель Киркпатрика и другие методы оценки эффективности обучения",
         "desc": "Мнение",
-        "link": "https://practicum.yandex.ru/b2b/blog/professionalnoe-razvitie-sotrudnikov/"
+        "link": "https://practicum.yandex.ru/b2b/blog/model-kirkpatrika-i-drugie-metody-otsenki-effektivnosti-obucheniya/"
       }
     ]
   },
